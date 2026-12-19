@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suzhe-ai-pricing"
+version = "0.1.0"
+description = "Zero-dependency Python CLI & SDK for 2026 flagship AI token cost estimation, live OpenAI/Anthropic/Gemini/Cursor/Grok/Stripe status telemetry, and SuZhe AI public JSON APIs."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "SuZhe AI", email = "support@suzhe.ai" },
+]
+keywords = [
+  "ai-pricing",
+  "llm",
+  "token-counter",
+  "openai",
+  "gpt-6-3-astra",
+  "gpt-live",
+  "gemini-helium",
+  "claude",
+  "status-monitor",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+suzhe-ai = "suzhe_ai_pricing.cli:main"
+
+[project.urls]
+Homepage = "https://suzhe.ai/en/token-counter"
+Documentation = "https://suzhe-ai-docs.readthedocs.io/"
+Repository = "https://github.com/suzhe-ai/ai-pricing-mcp"
+"Live Status" = "https://suzhe.ai/en/ai-status"
+Dataset = "https://suzhe-ai.github.io/ai-pricing-index/"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
