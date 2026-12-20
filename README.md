@@ -69,11 +69,15 @@ qa = fetch_qa(lang="en")
 
 ## Links
 
+- 2026 AI API Pricing Matrix: [https://suzhe.ai/en/ai-api-pricing](https://suzhe.ai/en/ai-api-pricing)
 - Web Token Counter: [https://suzhe.ai/en/token-counter](https://suzhe.ai/en/token-counter)
-- Documentation (Read the Docs): [https://suzhe-ai-docs.readthedocs.io/](https://suzhe-ai-docs.readthedocs.io/)
+- Interactive AI Plan Finder: [https://suzhe.ai/en/ai-plan-finder](https://suzhe.ai/en/ai-plan-finder)
+- ChatGPT Pro 50X vs Gemini Ultra Comparison: [https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra](https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra)
+- Documentation (Read the Docs): [https://suzhe-ai-docs.readthedocs.io/en/latest/](https://suzhe-ai-docs.readthedocs.io/en/latest/)
 - Live AI Status Radar: [https://suzhe.ai/en/ai-status](https://suzhe.ai/en/ai-status)
 - Open Pricing Dataset (CC BY 4.0): [https://suzhe-ai.github.io/ai-pricing-index/](https://suzhe-ai.github.io/ai-pricing-index/)
-- MCP Server (`@suzhe-ai/ai-pricing-mcp`): [https://github.com/suzhe-ai/ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp)
+- Chinese Billing & Error Guide: [https://suzhe-ai.github.io/ai-subscription-billing-guide/](https://suzhe-ai.github.io/ai-subscription-billing-guide/)
+- MCP Server (`@suzhe-ai/ai-pricing-mcp` v1.3.0): [https://github.com/suzhe-ai/ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp) (Remote Streamable HTTP: [https://suzhe.ai/mcp](https://suzhe.ai/mcp))
 
 ## License
 

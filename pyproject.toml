@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "suzhe-ai-pricing"
-version = "0.1.0"
+version = "1.0.0"
 description = "Zero-dependency Python CLI & SDK for 2026 flagship AI token cost estimation, live OpenAI/Anthropic/Gemini/Cursor/Grok/Stripe status telemetry, and SuZhe AI public JSON APIs."
 readme = "README.md"
 license = { text = "MIT" }
@@ -46,10 +46,13 @@ suzhe-ai = "suzhe_ai_pricing.cli:main"
 
 [project.urls]
 Homepage = "https://suzhe.ai/en/token-counter"
-Documentation = "https://suzhe-ai-docs.readthedocs.io/"
-Repository = "https://github.com/suzhe-ai/ai-pricing-mcp"
+"API Pricing" = "https://suzhe.ai/en/ai-api-pricing"
+"Plan Finder" = "https://suzhe.ai/en/ai-plan-finder"
+Documentation = "https://suzhe-ai-docs.readthedocs.io/en/latest/"
+Repository = "https://github.com/suzhe-ai/suzhe-ai-pricing"
 "Live Status" = "https://suzhe.ai/en/ai-status"
 Dataset = "https://suzhe-ai.github.io/ai-pricing-index/"
+"MCP Server" = "https://github.com/suzhe-ai/ai-pricing-mcp"
 
 [tool.setuptools]
 package-dir = { "" = "src" }
