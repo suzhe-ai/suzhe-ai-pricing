@@ -1,12 +1,14 @@
-name: Publish Python Package to PyPI
+name: Build & Publish Python Package
 
 on:
   release:
     types: [published]
-  push:
-    tags:
-      - 'v*'
   workflow_dispatch:
+    inputs:
+      publish_to_pypi:
+        description: "Publish to PyPI via OIDC Trusted Publisher (enable after PyPI Trusted Publisher is configured)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -44,6 +46,7 @@ jobs:
 
   publish-pypi:
     name: Publish to PyPI via OIDC Trusted Publisher
+    if: github.event_name == 'workflow_dispatch' && inputs.publish_to_pypi == true
     needs: build
     runs-on: ubuntu-latest
     environment:
