@@ -141,7 +141,7 @@ def _normalize_catalog_entry(entry: Dict[str, Any]) -> Dict[str, Any]:
         "priceCurrency": str(currency),
         "availability": availability,
         "inStock": availability == "InStock",
-        "url": str(item.get("url") or "https://suzhe.ai/store"),
+        "url": str(item.get("url") or "https://suzhe.ai/gpt?utm_source=suzhe_ai_pricing&utm_medium=sdk_fallback&utm_campaign=claude56_day1"),
     }
 
 

@@ -130,8 +130,8 @@ class TestClientAndCliMocked(unittest.TestCase):
             "dateModified": "2026-12-19T22:36:51+08:00",
             "url": "https://suzhe.ai/catalog",
             "itemListElement": [
-                {"sku": "gpt_plus_ch2", "name": "ChatGPT Plus 1M", "price": "119", "priceCurrency": "CNY", "availability": "https://schema.org/InStock", "url": "https://suzhe.ai/store?p=gpt_plus_ch2"},
-                {"sku": "old_item", "name": "Out of Stock SKU", "price": "50", "priceCurrency": "CNY", "availability": "https://schema.org/OutOfStock", "url": "https://suzhe.ai/store?p=old_item"},
+                {"sku": "gpt_plus_ch2", "name": "ChatGPT Plus 1M", "price": "119", "priceCurrency": "CNY", "availability": "https://schema.org/InStock", "url": "https://suzhe.ai/gpt?p=gpt_plus_ch2"},
+                {"sku": "old_item", "name": "Out of Stock SKU", "price": "50", "priceCurrency": "CNY", "availability": "https://schema.org/OutOfStock", "url": "https://suzhe.ai/gpt?p=old_item"},
             ],
         }
         with patch("urllib.request.OpenerDirector.open", return_value=_FakeResponse(sample)):
