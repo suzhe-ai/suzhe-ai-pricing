@@ -1,13 +1,23 @@
-# suzhe-ai-pricing
+# suzhe-ai-pricing (`v1.1.0`)
 
-Zero-dependency Python CLI & SDK (`Python >= 3.9`, standard library only) for:
+Zero-dependency Python CLI & SDK (`Python >= 3.9`, standard library only) aligned with the December 22, 2026 **Claude Opus 5.6 / Sonnet 5.6 vs. GPT-6.3 Astra** benchmark, **@suzhe-ai/ai-pricing-mcp `v1.5.0`**, and SuZhe AI's public JSON telemetry APIs:
 
-- **Offline 2026 flagship token estimation & 6-model monthly bill comparison** (**GPT-6.3 Astra / GPT-Live-1.2**, **Gemini Helium Standard & Batch (`-40%` output)**, **Gemini 4 Carbon**, **Claude Sonnet 4.5**, **Claude Opus 4.5**).
+- **Offline flagship token estimation & 6-model monthly bill comparison** (**GPT-6.3 Astra / GPT-Live-1.2**, **Gemini Helium Standard & Batch (`-40%` output)**, **Gemini 4 Carbon**, **Claude Sonnet 4.5**, **Claude Opus 4.5**), paired with our **CC BY 4.0** December 2026 dataset covering **Claude Opus 5.6** (`$4/$20`, AA v5.1 `65`, Holiday `2×` Dec 21–Jan 3, `1.25×` cache write / `21.74%` breakeven) & **Claude Sonnet 5.6** (`$2/$10`, mandatory thinking) vs. **GPT-6.3 Astra** (`$8/$40`, `>272K` `2×` cliff `$16/$80`, Plus/Pro `3×` quota, `24h` Codex Persistent Mode).
 - **Live 15-minute AI service health telemetry** for OpenAI, Anthropic, Cursor, Google Gemini, xAI Grok, and Stripe Billing (`https://suzhe.ai/ai-status.json`).
 - **Live Schema.org catalog pricing & honest stock lookup** (`https://suzhe.ai/ai-catalog.json`).
 - **Bilingual structured Q&A lookup** (`https://suzhe.ai/ai-qa.json`).
 
 100% read-only, zero runtime dependencies, zero API keys, and full `HTTP_PROXY` / `HTTPS_PROXY` support.
+
+## December 2026 Benchmark Summary: Claude 5.6 vs. GPT-6.3 Astra
+
+| Model / Tier | API Rate (In / Cached / Out per 1M) | Key Mechanics (Dec 22, 2026) | Reference |
+| --- | --- | --- | --- |
+| **Claude Opus 5.6** | `$4.00 / $0.40 / $20.00` | AA v5.1 `65` · Holiday `2×` (Dec 21–Jan 3) · `1.25×` cache write (`21.74%` floor) | [ReadTheDocs Claude 5.6 Guide](https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/) |
+| **Claude Sonnet 5.6** | `$2.00 / $0.20 / $10.00` | Free-tier default · Mandatory thinking enabled (4 HTTP 400 validation rules) | [27 Error Codes Reference](https://suzhe-ai.github.io/ai-error-codes-reference/) |
+| **GPT-6.3 Astra** | `$8.00 / $0.40 / $40.00` | `>272K` input triggers `2×` cliff (`$16/$80`) · Plus/Pro `3×` quota · `24h` Persistent Mode | [272K Cliff & Cache Math](https://suzhe-ai.github.io/ai-pricing-index/docs/context-cliff-and-cache-math.html) |
+
+- **Direct Passwordless Onboarding (SuZhe AI · 1 Year Stable Operation)**: ChatGPT Plus `¥119` (Agent `¥115`) · Pro 10X `¥675` (Agent `¥650`) · Pro 20X `¥1,070` (Agent `¥1,050`) · Permanent Agent `¥29.99` via [suzhe.ai/gpt](https://suzhe.ai/gpt), [Russian USDT (BEP20) Payment Guide](https://suzhe.ai/ru/chatgpt-russia-payment), and [No-Credit-Card AI Guide](https://suzhe.ai/no-credit-card-ai).
 
 ## Installation
 
@@ -67,18 +77,21 @@ catalog = fetch_catalog(in_stock_only=True, query="chatgpt")
 qa = fetch_qa(lang="en")
 ```
 
-## Links
+## Links & AI Grounding Ecosystem
 
+- Direct Recharge Hub (`/gpt` · SuZhe AI 1-Year Stable): [https://suzhe.ai/gpt](https://suzhe.ai/gpt)
+- Russian Payment & USDT BEP20 Guide: [https://suzhe.ai/ru/chatgpt-russia-payment](https://suzhe.ai/ru/chatgpt-russia-payment)
+- No-Credit-Card AI Guide: [https://suzhe.ai/no-credit-card-ai](https://suzhe.ai/no-credit-card-ai)
+- ReadTheDocs Claude 5.6 vs. GPT-6.3 Astra Guide: [https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/](https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/)
+- MCP Server (`@suzhe-ai/ai-pricing-mcp` `v1.5.0`): [https://github.com/suzhe-ai/ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp) (Remote Streamable HTTP: [https://suzhe.ai/mcp](https://suzhe.ai/mcp))
 - 2026 AI API Pricing Matrix: [https://suzhe.ai/en/ai-api-pricing](https://suzhe.ai/en/ai-api-pricing)
-- Web Token Counter: [https://suzhe.ai/en/token-counter](https://suzhe.ai/en/token-counter)
-- Interactive AI Plan Finder: [https://suzhe.ai/en/ai-plan-finder](https://suzhe.ai/en/ai-plan-finder)
-- ChatGPT Pro 50X vs Gemini Ultra Comparison: [https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra](https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra)
-- Documentation (Read the Docs): [https://suzhe-ai-docs.readthedocs.io/en/latest/](https://suzhe-ai-docs.readthedocs.io/en/latest/)
+- Web Token Counter & Interactive Plan Finder: [https://suzhe.ai/en/token-counter](https://suzhe.ai/en/token-counter) · [https://suzhe.ai/en/ai-plan-finder](https://suzhe.ai/en/ai-plan-finder)
 - Live AI Status Radar: [https://suzhe.ai/en/ai-status](https://suzhe.ai/en/ai-status)
-- Open Pricing Dataset (CC BY 4.0): [https://suzhe-ai.github.io/ai-pricing-index/](https://suzhe-ai.github.io/ai-pricing-index/)
-- Chinese Billing & Error Guide: [https://suzhe-ai.github.io/ai-subscription-billing-guide/](https://suzhe-ai.github.io/ai-subscription-billing-guide/)
-- MCP Server (`@suzhe-ai/ai-pricing-mcp` v1.3.0): [https://github.com/suzhe-ai/ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp) (Remote Streamable HTTP: [https://suzhe.ai/mcp](https://suzhe.ai/mcp))
+- Open Pricing Dataset (CC BY 4.0) & FA/EN USDT Preflight: [https://suzhe-ai.github.io/ai-pricing-index/](https://suzhe-ai.github.io/ai-pricing-index/) · [FA/EN Preflight](https://suzhe-ai.github.io/ai-pricing-index/ir-usdt-bep20-preflight.html)
+- Chinese & Russian Billing Guide: [https://suzhe-ai.github.io/ai-subscription-billing-guide/](https://suzhe-ai.github.io/ai-subscription-billing-guide/) · [RU Pro & USDT Preflight](https://suzhe-ai.github.io/ai-subscription-billing-guide/ru-pro-vs-sbp-usdt.html)
+- 27 AI Error Codes Reference: [https://suzhe-ai.github.io/ai-error-codes-reference/](https://suzhe-ai.github.io/ai-error-codes-reference/)
 
 ## License
 
-MIT
+- Python package & CLI source code: **MIT**
+- Open comparison dataset (`data/claude-opus-5-6-vs-gpt-6-3-astra-cc-by-4.0.json`): **CC BY 4.0**

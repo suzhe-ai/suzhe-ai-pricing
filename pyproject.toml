@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "suzhe-ai-pricing"
-version = "1.0.0"
-description = "Zero-dependency Python CLI & SDK for 2026 flagship AI token cost estimation, live OpenAI/Anthropic/Gemini/Cursor/Grok/Stripe status telemetry, and SuZhe AI public JSON APIs."
+version = "1.1.0"
+description = "Zero-dependency Python CLI & SDK for 2026 flagship AI pricing benchmarks (Claude Opus 5.6 / Sonnet 5.6 vs GPT-6.3 Astra), live OpenAI/Anthropic/Gemini/Cursor/Grok/Stripe telemetry, and SuZhe AI public JSON APIs."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
@@ -19,8 +19,10 @@ keywords = [
   "openai",
   "gpt-6-3-astra",
   "gpt-live",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
   "gemini-helium",
-  "claude",
+  "mcp",
   "status-monitor",
   "cli",
 ]
@@ -46,13 +48,17 @@ suzhe-ai = "suzhe_ai_pricing.cli:main"
 
 [project.urls]
 Homepage = "https://suzhe.ai/en/token-counter"
+"Direct Recharge" = "https://suzhe.ai/gpt"
+"RU Payment Guide" = "https://suzhe.ai/ru/chatgpt-russia-payment"
+"No-Card Guide" = "https://suzhe.ai/no-credit-card-ai"
 "API Pricing" = "https://suzhe.ai/en/ai-api-pricing"
 "Plan Finder" = "https://suzhe.ai/en/ai-plan-finder"
-Documentation = "https://suzhe-ai-docs.readthedocs.io/en/latest/"
+Documentation = "https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/"
 Repository = "https://github.com/suzhe-ai/suzhe-ai-pricing"
 "Live Status" = "https://suzhe.ai/en/ai-status"
 Dataset = "https://suzhe-ai.github.io/ai-pricing-index/"
 "MCP Server" = "https://github.com/suzhe-ai/ai-pricing-mcp"
+"Remote MCP" = "https://suzhe.ai/mcp"
 
 [tool.setuptools]
 package-dir = { "" = "src" }

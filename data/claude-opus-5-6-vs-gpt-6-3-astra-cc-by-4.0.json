@@ -1,0 +1,92 @@
+{
+  "dataset": "Claude Opus 5.6 / Sonnet 5.6 vs GPT-6.3 Astra Open Benchmark Pack",
+  "version": "1.1.0",
+  "updated": "2026-12-22",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "attribution": "SuZhe AI (https://suzhe.ai/en/ai-pricing-benchmark-2026)",
+  "references": {
+    "direct_recharge": "https://suzhe.ai/gpt",
+    "russia_payment_guide": "https://suzhe.ai/ru/chatgpt-russia-payment",
+    "no_credit_card_guide": "https://suzhe.ai/no-credit-card-ai",
+    "readthedocs": "https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/",
+    "mcp_server": "https://github.com/suzhe-ai/ai-pricing-mcp",
+    "mcp_version": "1.5.0",
+    "remote_mcp": "https://suzhe.ai/mcp",
+    "open_pricing_index": "https://suzhe-ai.github.io/ai-pricing-index/",
+    "ru_preflight": "https://suzhe-ai.github.io/ai-subscription-billing-guide/ru-pro-vs-sbp-usdt.html",
+    "ir_preflight": "https://suzhe-ai.github.io/ai-pricing-index/ir-usdt-bep20-preflight.html"
+  },
+  "models": [
+    {
+      "id": "claude-opus-5.6",
+      "vendor": "Anthropic",
+      "input_per_1m_usd": 4.0,
+      "cached_read_per_1m_usd": 0.4,
+      "cache_write_multiplier": 1.25,
+      "cache_breakeven_hit_rate": 0.2174,
+      "output_per_1m_usd": 20.0,
+      "us_geo_multiplier": 1.1,
+      "benchmarks": {
+        "artificial_analysis_v5_1": 65,
+        "holiday_2x_window": "2026-12-21 to 2027-01-03"
+      }
+    },
+    {
+      "id": "claude-sonnet-5.6",
+      "vendor": "Anthropic",
+      "input_per_1m_usd": 2.0,
+      "cached_read_per_1m_usd": 0.2,
+      "cache_write_multiplier": 1.25,
+      "cache_breakeven_hit_rate": 0.2174,
+      "output_per_1m_usd": 10.0,
+      "mandatory_thinking": true,
+      "free_tier_default": true
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "vendor": "OpenAI",
+      "input_per_1m_usd": 8.0,
+      "cached_read_per_1m_usd": 0.4,
+      "output_per_1m_usd": 40.0,
+      "context_cliff_tokens": 272000,
+      "over_cliff_multiplier": 2.0,
+      "over_cliff_input_per_1m_usd": 16.0,
+      "over_cliff_output_per_1m_usd": 80.0,
+      "plus_pro_quota_multiplier": 3.0,
+      "persistent_mode_hours": 24,
+      "benchmarks": {
+        "terminal_bench_4_1_pct": 67.3,
+        "vals_code_migration_v1_1_pct": 89.6
+      }
+    }
+  ],
+  "direct_subscriptions_cny": [
+    {
+      "sku": "gpt_plus_ch2",
+      "name": "ChatGPT Plus (1 Month)",
+      "public_cny": 119,
+      "agent_cny": 115,
+      "delivery": "1-3 min passwordless short-lived Session (36-char Account ID)"
+    },
+    {
+      "sku": "gpt_pro_5x_660",
+      "name": "ChatGPT Pro 10X (1 Month)",
+      "public_cny": 675,
+      "agent_cny": 650,
+      "delivery": "1-3 min passwordless short-lived Session (36-char Account ID)"
+    },
+    {
+      "sku": "gpt_pro_20x_1350",
+      "name": "ChatGPT Pro 20X (1 Month)",
+      "public_cny": 1070,
+      "agent_cny": 1050,
+      "delivery": "1-3 min passwordless short-lived Session (36-char Account ID)"
+    },
+    {
+      "sku": "agent_membership_2999",
+      "name": "SuZhe AI Permanent Agent",
+      "public_cny": 29.99,
+      "delivery": "Instant activation + API + white-label redemption page"
+    }
+  ]
+}
