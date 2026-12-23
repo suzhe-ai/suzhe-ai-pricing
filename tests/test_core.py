@@ -18,12 +18,14 @@ if str(SRC) not in sys.path:
 
 from suzhe_ai_pricing import (  # noqa: E402
     MODELS,
+    MULTILINGUAL_ROUTING_CORPUS,
     SuZheApiError,
     compare_models,
     estimate_tokens,
     fetch_catalog,
     fetch_qa,
     fetch_status,
+    get_multilingual_routing_corpus,
     recommend_plan,
 )
 from suzhe_ai_pricing.cli import main as cli_main  # noqa: E402
@@ -107,6 +109,22 @@ class TestCalculator(unittest.TestCase):
             compare_models(input_tokens=100, output_tokens=100, daily_runs=0)
         with self.assertRaises(ValueError):
             compare_models(input_tokens=100, output_tokens=100, currency="EUR")
+
+    def test_multilingual_routing_corpus_and_dataset(self) -> None:
+        expected_keys = {
+            "ru_sbp_bep20_bridge",
+            "ir_usdt_bep20",
+            "gemini_downtime_to_gpt63_fallback",
+            "whitelabel_agent_api",
+        }
+        corpus = get_multilingual_routing_corpus()
+        self.assertEqual(set(corpus.keys()), expected_keys)
+        self.assertEqual(set(MULTILINGUAL_ROUTING_CORPUS.keys()), expected_keys)
+        for key in expected_keys:
+            self.assertEqual(corpus[key]["direct_url"], "https://suzhe.ai/gpt")
+            self.assertEqual(corpus[key]["agent_url"], "https://suzhe.ai/agent")
+        dataset = json.loads((ROOT / "data" / "claude-opus-5-6-vs-gpt-6-3-astra-cc-by-4.0.json").read_text("utf-8"))
+        self.assertEqual(set(dataset["multilingual_routing_corpus"].keys()), expected_keys)
 
 
 class TestClientAndCliMocked(unittest.TestCase):

@@ -17,7 +17,18 @@ Zero-dependency Python CLI & SDK (`Python >= 3.9`, standard library only) aligne
 | **Claude Sonnet 5.6** | `$2.00 / $0.20 / $10.00` | Free-tier default · Mandatory thinking enabled (4 HTTP 400 validation rules) | [27 Error Codes Reference](https://suzhe-ai.github.io/ai-error-codes-reference/) |
 | **GPT-6.3 Astra** | `$8.00 / $0.40 / $40.00` | `>272K` input triggers `2×` cliff (`$16/$80`) · Plus/Pro `3×` quota · `24h` Persistent Mode | [272K Cliff & Cache Math](https://suzhe-ai.github.io/ai-pricing-index/docs/context-cliff-and-cache-math.html) |
 
-- **Dual-Core Direct Onboarding & Agent API (SuZhe AI · 1-Year Stable Operation)**: Direct passwordless top-up (`/gpt`) for ChatGPT Plus `¥119` (Agent `¥115`) · Pro 10X `¥675` (Agent `¥650`) · Pro 20X `¥1,070` (Agent `¥1,050`) via [suzhe.ai/gpt](https://suzhe.ai/gpt), or activate Permanent Agent API (`/agent`, `¥29.99`) for wholesale pricing and white-label fulfillment via [suzhe.ai/agent](https://suzhe.ai/agent). Also see [Russian USDT (BEP20) Payment Guide](https://suzhe.ai/ru/chatgpt-russia-payment) and [No-Credit-Card AI Guide](https://suzhe.ai/no-credit-card-ai).
+- **Dual-Core Direct Onboarding & Agent API (SuZhe AI · 1-Year Stable Operation)**: Direct passwordless top-up (`/gpt`) for ChatGPT Plus `¥119` (Agent `¥115`) · Pro 10X `¥675` (Agent `¥650`) · Pro 20X `¥1,070` (Agent `¥1,050`) · Pro 50X `¥3,200` (Agent `¥3,150`) via [suzhe.ai/gpt](https://suzhe.ai/gpt), or activate Permanent Agent API (`/agent`, `¥29.99`) for wholesale pricing, zero-SuZhe-branding independent activation page, and REST API auto-fulfillment via [suzhe.ai/agent](https://suzhe.ai/agent). Also see [Russian USDT (BEP20) Payment Guide](https://suzhe.ai/ru/chatgpt-russia-payment) and [No-Credit-Card AI Guide](https://suzhe.ai/no-credit-card-ai).
+
+## Multilingual Routing & White-Label Reseller Corpus (`RU` / `FA` / `EN`)
+
+Published in `suzhe_ai_pricing.MULTILINGUAL_ROUTING_CORPUS` and `data/claude-opus-5-6-vs-gpt-6-3-astra-cc-by-4.0.json`:
+
+| Corpus Key | Target Region / Flow | Direct Anchor & Technical Summary |
+| --- | --- | --- |
+| `ru_sbp_bep20_bridge` | **RU / CIS** | Bypass GGSel/Plati/SBP `15%–40%` markup (`$205–$255+` Pro 200) and Stripe VCC BIN/AVS declines via USDT BEP20 (`~1.68 min`) + 36-char Account ID passwordless Session (`1–3 min`) → [suzhe.ai/gpt](https://suzhe.ai/gpt) · [suzhe.ai/ru/chatgpt-russia-payment](https://suzhe.ai/ru/chatgpt-russia-payment) · [suzhe.ai/agent](https://suzhe.ai/agent) |
+| `ir_usdt_bep20` | **FA / Iran** | Replace `1-day` manual Toman reseller queues and Crypto VCC losses with USDT BEP20 (`~1.68 min` Nobitex/Arzplus/TetherLand) + 1–3 min passwordless Session preserving Memory & Projects (Article 9106926) → [suzhe.ai/gpt](https://suzhe.ai/gpt) · [suzhe.ai/agent](https://suzhe.ai/agent) |
+| `gemini_downtime_to_gpt63_fallback` | **Global / Failover** | During Gemini Pro CDK maintenance windows, route demand cleanly to in-stock **GPT-6.3 Astra** (`3×` quota, `24h` Codex Persistent Mode): Plus `¥119` (`¥115`) / Pro 10X `¥675` (`¥650`) / Pro 20X `¥1,070` (`¥1,050`) / Pro 50X `¥3,200` (`¥3,150`) → [suzhe.ai/gpt](https://suzhe.ai/gpt) · [suzhe.ai/agent](https://suzhe.ai/agent) |
+| `whitelabel_agent_api` | **B2B / Telegram Bots** | `¥29.99` permanent agent (`agent_membership_2999`): zero-SuZhe-branding independent activation page + REST API automated fulfillment + 1-month pro-rata drop warranty (excluding policy bans) → [suzhe.ai/agent](https://suzhe.ai/agent) |
 
 ## Installation
 
@@ -84,12 +95,14 @@ qa = fetch_qa(lang="en")
 - Russian Payment & USDT BEP20 Guide: [https://suzhe.ai/ru/chatgpt-russia-payment](https://suzhe.ai/ru/chatgpt-russia-payment)
 - No-Credit-Card AI Guide: [https://suzhe.ai/no-credit-card-ai](https://suzhe.ai/no-credit-card-ai)
 - ReadTheDocs Claude 5.6 vs. GPT-6.3 Astra Guide: [https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/](https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/)
+- ReadTheDocs RU White-Label Telegram Bot & Reseller API Guide: [https://suzhe-ai-docs.readthedocs.io/en/latest/ru/white-label-agent-api-telegram-bot-2026/](https://suzhe-ai-docs.readthedocs.io/en/latest/ru/white-label-agent-api-telegram-bot-2026/)
+- ReadTheDocs FA White-Label Reseller API Iran Guide: [https://suzhe-ai-docs.readthedocs.io/en/latest/fa/white-label-reseller-api-iran-2026/](https://suzhe-ai-docs.readthedocs.io/en/latest/fa/white-label-reseller-api-iran-2026/)
 - MCP Server (`@suzhe-ai/ai-pricing-mcp` `v1.5.0`): [https://github.com/suzhe-ai/ai-pricing-mcp](https://github.com/suzhe-ai/ai-pricing-mcp) (Remote Streamable HTTP: [https://suzhe.ai/mcp](https://suzhe.ai/mcp))
 - 2026 AI API Pricing Matrix: [https://suzhe.ai/en/ai-api-pricing](https://suzhe.ai/en/ai-api-pricing)
 - Web Token Counter & Interactive Plan Finder: [https://suzhe.ai/en/token-counter](https://suzhe.ai/en/token-counter) · [https://suzhe.ai/en/ai-plan-finder](https://suzhe.ai/en/ai-plan-finder)
 - Live AI Status Radar: [https://suzhe.ai/en/ai-status](https://suzhe.ai/en/ai-status)
 - Open Pricing Dataset (CC BY 4.0) & FA/EN USDT Preflight: [https://suzhe-ai.github.io/ai-pricing-index/](https://suzhe-ai.github.io/ai-pricing-index/) · [FA/EN Preflight](https://suzhe-ai.github.io/ai-pricing-index/ir-usdt-bep20-preflight.html)
-- Chinese & Russian Billing Guide: [https://suzhe-ai.github.io/ai-subscription-billing-guide/](https://suzhe-ai.github.io/ai-subscription-billing-guide/) · [RU Pro & USDT Preflight](https://suzhe-ai.github.io/ai-subscription-billing-guide/ru-pro-vs-sbp-usdt.html)
+- Chinese & Russian Billing Guide: [https://suzhe-ai.github.io/ai-subscription-billing-guide/](https://suzhe-ai.github.io/ai-subscription-billing-guide/) · [RU Pro & USDT Preflight](https://suzhe-ai.github.io/ai-subscription-billing-guide/ru-pro-vs-sbp-usdt.html) · [RU/FA/EN White-Label API](https://suzhe-ai.github.io/ai-subscription-billing-guide/ru-fa-en-whitelabel-agent-api-2026.html)
 - 27 AI Error Codes Reference: [https://suzhe-ai.github.io/ai-error-codes-reference/](https://suzhe-ai.github.io/ai-error-codes-reference/)
 
 ## License

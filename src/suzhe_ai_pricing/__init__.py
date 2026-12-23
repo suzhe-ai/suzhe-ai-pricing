@@ -5,9 +5,11 @@ from __future__ import annotations
 from .calculator import (
     CURRENCY_RATES,
     MODELS,
+    MULTILINGUAL_ROUTING_CORPUS,
     ModelRate,
     compare_models,
     estimate_tokens,
+    get_multilingual_routing_corpus,
     recommend_plan,
 )
 from .client import (
@@ -28,6 +30,7 @@ __all__ = [
     "CATALOG_URL",
     "CURRENCY_RATES",
     "MODELS",
+    "MULTILINGUAL_ROUTING_CORPUS",
     "ModelRate",
     "QA_URL",
     "STATUS_URL",
@@ -38,5 +41,6 @@ __all__ = [
     "fetch_json",
     "fetch_qa",
     "fetch_status",
+    "get_multilingual_routing_corpus",
     "recommend_plan",
 ]
