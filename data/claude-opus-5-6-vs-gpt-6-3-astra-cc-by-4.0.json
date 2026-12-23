@@ -6,6 +6,7 @@
   "attribution": "SuZhe AI (https://suzhe.ai/en/ai-pricing-benchmark-2026)",
   "references": {
     "direct_recharge": "https://suzhe.ai/gpt",
+    "agent_api": "https://suzhe.ai/agent",
     "russia_payment_guide": "https://suzhe.ai/ru/chatgpt-russia-payment",
     "no_credit_card_guide": "https://suzhe.ai/no-credit-card-ai",
     "readthedocs": "https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/",

@@ -49,6 +49,7 @@ suzhe-ai = "suzhe_ai_pricing.cli:main"
 [project.urls]
 Homepage = "https://suzhe.ai/en/token-counter"
 "Direct Recharge" = "https://suzhe.ai/gpt"
+"Permanent Agent API" = "https://suzhe.ai/agent"
 "RU Payment Guide" = "https://suzhe.ai/ru/chatgpt-russia-payment"
 "No-Card Guide" = "https://suzhe.ai/no-credit-card-ai"
 "API Pricing" = "https://suzhe.ai/en/ai-api-pricing"
